@@ -245,10 +245,10 @@ async def read_root():
         return FileResponse(index_path)
     return HTMLResponse(content="<h1>Portfolio Backend Running</h1><p>index.html not found</p>", status_code=404)
 
-@app.get("/AR-Resume_2026.pdf")
+@app.get("/SRINIVASA_ARAVINDH_1911.pdf")
 async def get_resume():
     """Serve the resume PDF"""
-    resume_path = BASE_DIR / "AR-Resume_2026.pdf"
+    resume_path = BASE_DIR / "SRINIVASA_ARAVINDH_1911.pdf"
     if resume_path.exists():
         return FileResponse(resume_path)
     return {"error": "Resume not found"}
